@@ -1,0 +1,23 @@
+{
+  "name": "Morna × Verdi",
+  "fonts": { "heading": "poppins", "body": "inter", "mono": "jetbrains" },
+  "colors": {
+    "primary": "#D6217F",
+    "primaryAlt": "#C2186A",
+    "accent": "#8B2EA8",
+    "secondary": "#3B9FE0",
+    "verdi": "#00B267",
+    "verdiDark": "#0A8F54",
+    "ink": "#1C2030",
+    "inkSoft": "#454C63",
+    "muted": "#8A91A6",
+    "hairline": "#E6E8F0",
+    "bg": "#FFFFFF",
+    "bgSoft": "#F5F6FA",
+    "codeBg": "#161B2C",
+    "success": "#00B267"
+  },
+  "gradientAngle": 115,
+  "gradientStops": ["#D6217F", "#8B2EA8", "#3B9FE0"],
+  "logo": { "text": "morna", "tagline": "TECH", "rounded": true }
+}

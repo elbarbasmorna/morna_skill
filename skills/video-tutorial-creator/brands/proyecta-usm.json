@@ -1,0 +1,21 @@
+{
+  "name": "Proyecta USM",
+  "fonts": { "heading": "poppins", "body": "inter", "mono": "jetbrains" },
+  "colors": {
+    "primary": "#0056B3",
+    "primaryAlt": "#00417F",
+    "accent": "#2E86E0",
+    "secondary": "#FFC107",
+    "ink": "#16233A",
+    "inkSoft": "#45516B",
+    "muted": "#8A93A6",
+    "hairline": "#E4E8F0",
+    "bg": "#FFFFFF",
+    "bgSoft": "#F4F7FB",
+    "codeBg": "#0C1A2E",
+    "success": "#2E9E5B"
+  },
+  "gradientAngle": 120,
+  "gradientStops": ["#00417F", "#0056B3", "#2E86E0"],
+  "logo": { "text": "Proyecta", "tagline": "USM", "rounded": true }
+}

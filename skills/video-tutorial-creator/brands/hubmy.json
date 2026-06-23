@@ -1,0 +1,21 @@
+{
+  "name": "Hubmy",
+  "fonts": { "heading": "poppins", "body": "inter", "mono": "jetbrains" },
+  "colors": {
+    "primary": "#D6217F",
+    "primaryAlt": "#C2186A",
+    "accent": "#8B2EA8",
+    "secondary": "#3B9FE0",
+    "ink": "#23283D",
+    "inkSoft": "#4A5168",
+    "muted": "#8A91A6",
+    "hairline": "#E7E9F0",
+    "bg": "#FFFFFF",
+    "bgSoft": "#F6F7FB",
+    "codeBg": "#1B2236",
+    "success": "#22B07A"
+  },
+  "gradientAngle": 120,
+  "gradientStops": ["#C2186A", "#8B2EA8", "#3B9FE0"],
+  "logo": { "text": "morna", "tagline": "TECH", "rounded": true }
+}

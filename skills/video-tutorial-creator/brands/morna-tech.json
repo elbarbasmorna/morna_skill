@@ -1,0 +1,21 @@
+{
+  "name": "Morna Tech",
+  "fonts": { "heading": "space-grotesk", "body": "inter", "mono": "jetbrains" },
+  "colors": {
+    "primary": "#E11D74",
+    "primaryAlt": "#B81E8E",
+    "accent": "#7A2FB0",
+    "secondary": "#2E8BE6",
+    "ink": "#1C2030",
+    "inkSoft": "#454C63",
+    "muted": "#8A91A6",
+    "hairline": "#E6E8F0",
+    "bg": "#FFFFFF",
+    "bgSoft": "#F5F6FA",
+    "codeBg": "#161B2C",
+    "success": "#1FA971"
+  },
+  "gradientAngle": 115,
+  "gradientStops": ["#E11D74", "#7A2FB0", "#2E8BE6"],
+  "logo": { "text": "morna", "tagline": "TECH", "rounded": true }
+}
